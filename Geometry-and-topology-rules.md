@@ -1,8 +1,10 @@
 Geometry:
+
 1. Geometry must be valid
 2. Geometry must be single part
 
 Topology:
+
 1. Must not have duplicate features
 2. Must not have overlapping features
 3. End nodes of lines at crossings must touch
