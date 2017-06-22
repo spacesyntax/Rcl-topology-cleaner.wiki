@@ -2,7 +2,7 @@ The tool deal with errors in geometries of features and its topological relation
 
 ## Geometry
 
-••1. Geometry must be valid••
+**1. Geometry must be valid**
 - The validity is checked using python wrapper for GEOS geometry engine.
 - Points are also invalid features for a network, supposing that a network is composed only of edges from a graph perspective.
 
@@ -24,10 +24,13 @@ The tool deal with errors in geometries of features and its topological relation
 
 **4. Crossings must have more than two end nodes, or nodes become vertices (affects check attribute consistence)**
 - Lines are merged between intersections, to create single links between junctions. This changes attribute consistency with the output type specified by the user. 
-§∞¢•ªº∞¢¶If temporary or shapefile format is selected then the attribute of merged lines is randomly chosen from the set of merged lines. In postgis format the attributes of merged lines are converted to arrays of unique values of their ancestors. 
+
+• If temporary or shapefile format is selected then the attribute of merged lines is randomly chosen from the set of merged lines. 
+• In postgis format the attributes of merged lines are converted to arrays of unique values of their ancestors. 
 
 **5. End nodes can be dangles (no crossing)**
 
-**6.**
-
 **7. Where lines intersect without nodes there is no crossing**
+The option to create unlinks layer provides a way to create a point layer at crossing point of lines, this includes crossing point where the features share a vertex or not. When tested with OpenStreetMap the unlinks layer creates more points than necessary as unlinked features do not share vertices where they cross. 
+
+This is different in OS Open Roads dataset where unlinked lines do share a vertex. The intention here is to make a separate unlinks tool that can be run before or after the cleaning process, as necessary. [Issue #31 Unlinks incorrect with OSM datasets](https://github.com/OpenDigitalWorks/Rcl-topology-cleaner/issues/31)
