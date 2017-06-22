@@ -1,15 +1,28 @@
-Geometry:
+The cleaning algorithms performs the following processes in the specified order:
 
-1. Clean invalid geometries using simple features tool from QGIS API (or PostGIS if relevant)
-2. Break geometries into single parts
+#0. 
+##Snap
+Geometries of the input layer are translated in well-known-represenation strings and the number of decimals of coordinates are cut off at the x decimal precision when specified by the user.
 
-Topology:
+1. Geometry errors are removed (invalid, point geometries) or become single part geometries (multipart geometries) using methods from QGIS API
 
-1. Remove duplicates
-2. Snap line end nodes that don't touch, within threshold
-3. Merge two lines that touch only one another (no crossing)
-4. Break lines that intersect at vertices
-5. Break lines that intersect at a vertex the end nodes of other lines
-6. Remove overlapping segments (could be result from steps 4 and 5, some can become duplicates)
-7. Remove orphans
-8. Identify connected components
+2. Duplicate geometries are removed. 
+
+3. Identify intersecting features.
+
+at points 
+self intersections
+
+multipoints
+
+lines
+
+multilines 
+
+isolated lines 
+
+4. merge 
+
+5. isolated lines  
+
+
