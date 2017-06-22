@@ -12,7 +12,7 @@ The tool deal with errors in geometries of features and its topological relation
 ## Topology
 
 1. Must not have **duplicates features**
-- If many features have the same geometry, only one feature is kept chosen randomly. 
+- If many features have the same geometry only one feature is kept . 
 
 2. Must not have **overlapping features**
 - Overlapping features are eliminated. The overlapping section between features is cleaned by keeping only one feature similarly to the removal of duplicate features. 
@@ -22,13 +22,13 @@ The tool deal with errors in geometries of features and its topological relation
 - Lines must be split at vertices that intersect vertices of other lines.
 - Lines must be split where they intersect themselves.
 
-4. Crossings must have more than two end nodes, or nodes become vertices (affects check attribute consistence)**
+4. Crossings must have more than two end nodes, or nodes become vertices **
 
-Lines are merged between intersections, to create single links between junctions. This changes attribute consistency with the output type specified by the user. A junction is a point where the endpoints of three or more lines intersect.
+Lines are merged between intersections, to create single links between junctions. A junction is regarded as a point where at least one endpoint of three or more lines intersect. This can affect in the output layer [attribute consistency]
 
-• If temporary or shapefile format is selected then the attribute of merged lines is randomly chosen from the set of merged lines. 
+• If **temporary or shapefile** format is selected then the attribute of merged lines is randomly chosen from the set of merged lines. 
 
-• In postgis format the attributes of merged lines are converted to arrays of unique values of their ancestors. 
+• In **postgis format** the attributes of merged lines are converted to arrays of unique values of their ancestors. 
 
 **5. End nodes can be dangles (no crossing)**
 
