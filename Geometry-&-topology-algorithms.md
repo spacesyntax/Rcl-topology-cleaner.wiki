@@ -1,8 +1,6 @@
 The cleaning algorithms performs the following processes in the specified order:
 
-# 0.
- 
-## Snap
+# 0.Snap
 
 Geometries of the input layer are translated in well-known-represenation strings and the number of decimals of coordinates are cut off at the x decimal precision when specified by the user.
 
