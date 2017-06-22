@@ -23,9 +23,10 @@ The tool deal with errors in geometries of features and its topological relation
 - Lines must be split where they intersect themselves.
 
 **4. Crossings must have more than two end nodes, or nodes become vertices (affects check attribute consistence)**
-- Lines are merged between intersections, to create single links between junctions. This changes attribute consistency with the output type specified by the user. 
+Lines are merged between intersections, to create single links between junctions. This changes attribute consistency with the output type specified by the user. 
 
 • If temporary or shapefile format is selected then the attribute of merged lines is randomly chosen from the set of merged lines. 
+
 • In postgis format the attributes of merged lines are converted to arrays of unique values of their ancestors. 
 
 **5. End nodes can be dangles (no crossing)**
