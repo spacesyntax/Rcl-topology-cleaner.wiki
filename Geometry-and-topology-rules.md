@@ -4,7 +4,7 @@ The tool deal with errors in geometries of features and its topological relation
 
 1. Geometry must be **valid**
 
-*The validity is checked using python wrapper for GEOS geometry engine.*
+###### *The validity is checked using python wrapper for GEOS geometry engine.*
 
 2. Must not have **points**
 
