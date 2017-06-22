@@ -32,8 +32,11 @@ Lines are merged between intersections, to create single links between junctions
 
 **5. End nodes can be dangles (no crossing)**
 
-**7. Where lines intersect without nodes there is no crossing**
+**6. Where lines intersect without nodes there is no crossing**
 
 The option to create unlinks layer provides a way to create a point layer at crossing point of lines, this includes crossing point where the features share a vertex or not. When tested with OpenStreetMap the unlinks layer creates more points than necessary as unlinked features do not share vertices where they cross. 
 
 This is different in OS Open Roads dataset where unlinked lines do share a vertex. The intention here is to make a separate unlinks tool that can be run before or after the cleaning process, as necessary. [Issue #31 Unlinks incorrect with OSM datasets](https://github.com/OpenDigitalWorks/Rcl-topology-cleaner/issues/31)
+
+**7.Isolated lines are removed**
+Lines that are not connected to any other line in the system are deleted.
