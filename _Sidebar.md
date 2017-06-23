@@ -1,14 +1,14 @@
 [Home]()
 
-[Functionality]
+[Functionality]()
 
-[Geometry & topology rules ]
+[Geometry & topology rules]()
 
-[Cleaning algorithm]
+[Cleaning algorithm]()
 
-[User options]
+[User options]()
 
-[Output Format]
+[Output Format]()
 
-[References]
+[References]()
 
