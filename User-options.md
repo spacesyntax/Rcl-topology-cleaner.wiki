@@ -1,6 +1,6 @@
 Prior to the analysis the user must specify the following:
 
-1.Choose the **input** network layer (can be any QGIS layer)
+**1.** Choose the **input** network layer (can be any QGIS layer)
 	
 2.Choose to apply a **decimal precision** threshold to **snap** the endpoints of geometries.*(optional)*
 
