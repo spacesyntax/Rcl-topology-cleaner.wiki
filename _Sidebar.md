@@ -1,4 +1,4 @@
-[Home]()
+[Home](https://github.com/OpenDigitalWorks/Rcl-topology-cleaner/wiki)
 
 [Functionality](https://github.com/OpenDigitalWorks/Rcl-topology-cleaner/wiki/Functionality)
 
