@@ -5,7 +5,7 @@ The cleaning algorithms performs the following processes in the specified order:
 Geometries of the input layer are translated in well-known-representation strings and the number of decimals of coordinates are cut off at the x decimal precision if specified by the user.
 
 ## 1. Geometry cleaning
-Geometry errors are removed (invalid, point geometries) or become single part geometries (multipart geometries). 
+Invalid and point geometries are removed. Multipart geometries are broken into their single part compinents. 
 
 ## 2. Topology cleaning
  **2.1. Cleaning of duplicate features**
