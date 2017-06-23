@@ -11,9 +11,7 @@ Invalid and point geometries are removed. Multipart geometries are broken into t
  * **2.1. Cleaning of duplicate features**
    If multiple features have the same geometry only one feature is kept. 
 
- * **2.2. Cleaning of isolated lines** 
-
- * **2.3. Breaking intersecting features**
+ * **2.2. Breaking intersecting features**
 The algorithm loops through every line in the network and checks where it intersects with other lines. Intersections can be: 
 
 * points (shared vertices or vertex - endpoint) 
@@ -21,10 +19,10 @@ The algorithm loops through every line in the network and checks where it inters
 * lines (overlapping features) 
 * multilines (overlapping features)   
 
- * **2.4. Cleaning isolated lines** 
+ * **2.3. Cleaning isolated lines** 
 
- * **2.5. Merging lines between intersections** 
+ * **2.4. Merging lines between intersections** 
 
- * **2.6. Cleaning of isolated lines** 
+ * **2.5. Cleaning of isolated lines** 
 
 
