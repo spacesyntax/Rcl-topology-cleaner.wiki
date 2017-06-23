@@ -4,6 +4,8 @@
 
 [Geometry & topology rules]()
 
+[Examples]()
+
 [Cleaning algorithm]()
 
 [User options]()
