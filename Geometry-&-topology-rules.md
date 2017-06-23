@@ -18,6 +18,6 @@ The tool deal with errors in geometries of features and their topological relati
 
 4. **Crossings must have more than two end nodes**, or nodes become vertices 
 
-**5. Where lines intersect without nodes there is no crossing**
+5. **Where lines intersect without nodes there is no crossing**
 
 6.**Isolated lines** are removed
