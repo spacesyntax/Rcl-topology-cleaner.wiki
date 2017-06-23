@@ -11,3 +11,5 @@ Here you can find the user manual discussing the [functionality](https://github.
 <sup>1</sup>[Dalton N., Peponis J., Dalton R.,  2003, To tame a TIGER one has to know its nature: Extending weighted angular integration analysis to the description of GIS road-centreline data for large scale urban analysis, Proceedings, 4th International Space Syntax Symposium, London 2003](http://nrl.northumbria.ac.uk/3910/1/To_tame_a_TIGER_dalton.pdf)
 
 [Turner, A., 2005, Could a road-centre line be an axial line in disguise? Proceedings of the 5th International Symposium on Space Syntax, TU Delft (Techne Press, Amsterdam) Vol. 1 pp. 145-159.](http://spacesyntax.tudelft.nl/media/Long%20papers%20I/alasdairturner2.pdf)
+
+[Turner, A., 2007. From axial to road-centre lines: a new representation for space syntax and a new model of route choice for transport network analysis. Environment and Planning B: Planning and Design 34, 539–555. doi:10.1068/b32067](https://pdfs.semanticscholar.org/e0dc/a5e2471b514c57200913499b8476574ab781.pdf)
