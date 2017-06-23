@@ -2,11 +2,11 @@ The tool deal with errors in geometries of features and their topological relati
 
 ## Geometry
 
-1. Geometry must be **valid**. 
+1. Must be **valid**. 
 
 2. Must not have **points**
 
-3. Geometry must be **single part**
+3. Must be **single part**
 
 ## Topology
 
