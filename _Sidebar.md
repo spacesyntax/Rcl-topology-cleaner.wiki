@@ -1,6 +1,14 @@
-_Home
-_Functionality
-_Geometry & topology rules 
-_Cleaning algorithm
-User options
-Output Format 
+[Home]()
+
+[Functionality]
+
+[Geometry & topology rules ]
+
+[Cleaning algorithm]
+
+[User options]
+
+[Output Format]
+
+[References]
+
