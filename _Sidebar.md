@@ -8,7 +8,7 @@
 
 [User options]()
 
-[Output Format]()
+[Output format]()
 
 [References]()
 
