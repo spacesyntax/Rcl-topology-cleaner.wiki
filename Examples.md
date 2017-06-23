@@ -1,1 +1,1 @@
-[](https://github.com/OpenDigitalWorks/Rcl-topology-cleaner/blob/master/examples/Topology%20and%20geometry%20rules.PNG)
+![](https://github.com/OpenDigitalWorks/Rcl-topology-cleaner/blob/master/examples/Topology%20and%20geometry%20rules.PNG)
