@@ -1,6 +1,6 @@
 [Home]()
 
-[Functionality]()
+[Functionality](/Functionality)
 
 [Geometry & topology rules]()
 
