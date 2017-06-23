@@ -14,7 +14,7 @@ Invalid and point geometries are removed. Multipart geometries are broken into t
  * **2.2. Breaking intersecting features**
 The algorithm loops through every line in the network and checks where it intersects with other lines. Intersections can be: 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;points (shared vertices or vertex - endpoint) 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;points (shared vertices or vertex - endpoint including self intersections) 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;multipoints 
 
