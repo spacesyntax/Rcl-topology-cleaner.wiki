@@ -8,7 +8,7 @@ Geometries of the input layer are translated in well-known-representation string
 Invalid and point geometries are removed. Multipart geometries are broken into their single part compinents. 
 
 ## 2. Topology cleaning
- ***2.1. Cleaning of duplicate features**
+ * **2.1. Cleaning of duplicate features**
    If multiple features have the same geometry only one feature is kept. 
 
  **2.2. Cleaning of isolated lines** 
