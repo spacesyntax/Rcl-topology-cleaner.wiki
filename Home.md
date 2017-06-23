@@ -6,6 +6,8 @@ RCL Topology Cleaner is a QGIS plugin, designed to clean topological errors of r
 
 Here you can find the user manual discussing the [functionality](https://github.com/OpenDigitalWorks/Rcl-topology-validation/wiki/Functionality) and [features](https://github.com/OpenDigitalWorks/Rcl-topology-validation/wiki/UI-and-UX) of the tool. 
 
+--------------------------------------------------------------------------------------------------------------------------
+
 <sup>1</sup>[Dalton N., Peponis J., Dalton R.,  2003, To tame a TIGER one has to know its nature: Extending weighted angular integration analysis to the description of GIS road-centreline data for large scale urban analysis, Proceedings, 4th International Space Syntax Symposium, London 2003](http://nrl.northumbria.ac.uk/3910/1/To_tame_a_TIGER_dalton.pdf)
 
 [Turner, A., 2005, Could a road-centre line be an axial line in disguise? Proceedings of the 5th International Symposium on Space Syntax, TU Delft (Techne Press, Amsterdam) Vol. 1 pp. 145-159.](http://spacesyntax.tudelft.nl/media/Long%20papers%20I/alasdairturner2.pdf)
