@@ -1,17 +1,15 @@
 The tool deal with errors in geometries of features and its topological relationships. 
 
 ## Geometry
---------------------------------------------------------------------------------------------------------------------------
 
 1. Geometry must be **valid**. 
 
 2. Must not have **points**
 
 3. Geometry must be **single part**
-- A multipart geometry is broken into its single part geometry components. 
+
 
 ## Topology
---------------------------------------------------------------------------------------------------------------------------
 
 1. Must not have **duplicates features**
 - If many features have the same geometry only one feature is kept. 
