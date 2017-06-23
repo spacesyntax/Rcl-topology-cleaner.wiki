@@ -20,4 +20,4 @@ The tool deal with errors in geometries of features and their topological relati
 
 5. **Where lines intersect without nodes there is no crossing**
 
-6.**Isolated lines** are removed
+6. **Isolated lines** are removed
