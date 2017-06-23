@@ -1,22 +1,20 @@
 The tool deal with errors in geometries of features and its topological relationships. 
 
 ## Geometry
+--------------------------------------------------------------------------------------------------------------------------
 
-1. Geometry must be **valid**
-
-###### *The validity is checked using python wrapper for GEOS geometry engine.*
+1. Geometry must be **valid**. 
 
 2. Must not have **points**
 
-*Point geometries are removed*
-
-2. Geometry must be **single part**
-- Multiparts geometries, usually combined sets of 
+3. Geometry must be **single part**
+- A multipart geometry is broken into its single part geometry components. 
 
 ## Topology
+--------------------------------------------------------------------------------------------------------------------------
 
 1. Must not have **duplicates features**
-- If many features have the same geometry only one feature is kept . 
+- If many features have the same geometry only one feature is kept. 
 
 2. Must not have **overlapping features**
 - Overlapping features are eliminated. The overlapping section between features is cleaned by keeping only one feature similarly to the removal of duplicate features. 
