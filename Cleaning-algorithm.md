@@ -23,10 +23,10 @@ The algorithm loops through every line in the network and checks where it inters
 
 When features overlap, the overlapping section is cleaned by keeping only one feature.  This is similar to the  removal of duplicate features.
 
-## 2.4. Cleaning isolated lines 
+ **2.4. Cleaning isolated lines** 
 
-## 2.5. Merging lines between intersections 
+ **2.5. Merging lines between intersections** 
 
-## 2.6. Cleaning of isolated lines  
+ **2.6. Cleaning of isolated lines** 
 
 
